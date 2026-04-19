@@ -1,0 +1,15 @@
+Time resolution is 1 ps
+TB: sending 64 UART bytes (3×3 hotspot at centre)...
+TB: UART transfer complete.
+=== SIMULATION RESULTS ===
+done_led      = 1  (expect 1)
+occ_buzzer    = 1  (expect 1)
+hotspot_out   = 200 (expect 200)
+hotspot_x_out = 3 (expect 3-5)
+hotspot_y_out = 3 (expect 3-5)
+edge_out      = 64 (expect >5, got all bg=30 > N=5 → 64 is correct)
+cached_thot   = 100 (expect 100)
+cached_n      = 5 (expect 5)
+occ_flag      = 1  (expect 1)
+>>> PASS
+$finish called at time : 5687665 ns : File "D:/vivado_projects/l3/l3.srcs/sim_1/new/tb_system.v" Line 156

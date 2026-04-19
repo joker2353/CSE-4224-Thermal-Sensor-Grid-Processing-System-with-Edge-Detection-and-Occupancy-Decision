@@ -1,0 +1,1 @@
+-debug "typical" -top "multiplier_tb" -snapshot "tb" --timescale "1ns/1ps" --override_timeunit --override_timeprecision 

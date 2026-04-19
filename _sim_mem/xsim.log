@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Fri Apr  3 22:34:05 2026
+# Process ID: 34092
+# Current directory: D:/vivado_projects/l3/_sim_mem
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb/xsim_script.tcl}
+# Log file: D:/vivado_projects/l3/_sim_mem/xsim.log
+# Journal file: D:/vivado_projects/l3/_sim_mem\xsim.jou
+# Running On: Unbounded, OS: Windows, CPU Frequency: 3700 MHz, CPU Physical cores: 12, Host memory: 33934 MB
+#-----------------------------------------------------------
+source xsim.dir/tb/xsim_script.tcl
+# xsim {tb} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: read 0xAB from 0x10
+$finish called at time : 110 ns : File "d:/vivado_projects/l3/l3.srcs/sim_1/new/memory_unit_tb.v" Line 64
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Apr  3 22:34:07 2026...

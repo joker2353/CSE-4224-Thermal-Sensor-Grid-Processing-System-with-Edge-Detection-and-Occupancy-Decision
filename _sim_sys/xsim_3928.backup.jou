@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# xsim v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Thu Apr 16 19:43:52 2026
+# Process ID: 3928
+# Current directory: D:/vivado_projects/l3/_sim_sys
+# Command line: xsim.exe -nolog -mode tcl -source {xsim.dir/tb_system_snap/xsim_script.tcl}
+# Log file: 
+# Journal file: D:/vivado_projects/l3/_sim_sys\xsim.jou
+# Running On: Unbounded, OS: Windows, CPU Frequency: 3700 MHz, CPU Physical cores: 12, Host memory: 33934 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_system_snap/xsim_script.tcl
+run -all

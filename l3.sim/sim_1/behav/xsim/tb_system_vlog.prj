@@ -1,0 +1,21 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../l3.srcs/sources_1/new/MarReg8.v" \
+"../../../../l3.srcs/sources_1/new/MbrReg8.v" \
+"../../../../l3.srcs/sources_1/new/MemoryUnit.v" \
+"../../../../l3.srcs/sources_1/new/Ram256x8.v" \
+"../../../../l3.srcs/sources_1/new/SevenSegDisplay.v" \
+"../../../../l3.srcs/sources_1/new/address_gen.v" \
+"../../../../l3.srcs/sources_1/new/alu_mac.v" \
+"../../../../l3.srcs/sources_1/new/control_unit.v" \
+"../../../../l3.srcs/sources_1/new/datapath_bus.v" \
+"../../../../l3.srcs/sources_1/new/registers.v" \
+"../../../../l3.srcs/sources_1/new/top.v" \
+"../../../../l3.srcs/sources_1/new/uart_rx.v" \
+"../../../../l3.srcs/sim_1/new/tb_system.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

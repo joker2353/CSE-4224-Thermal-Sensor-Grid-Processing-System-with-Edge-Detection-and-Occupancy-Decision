@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/vivado_projects/l3/l3.srcs/sources_1/new/Ram256x8.v" into library work
+INFO: [VRFC 10-311] analyzing module Ram256x8
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/vivado_projects/l3/l3.srcs/sources_1/new/MarReg8.v" into library work
+INFO: [VRFC 10-311] analyzing module MarReg8
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/vivado_projects/l3/l3.srcs/sources_1/new/MbrReg8.v" into library work
+INFO: [VRFC 10-311] analyzing module MbrReg8
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/vivado_projects/l3/l3.srcs/sources_1/new/MemoryUnit.v" into library work
+INFO: [VRFC 10-311] analyzing module MemoryUnit
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/vivado_projects/l3/l3.srcs/sim_1/new/memory_unit_tb.v" into library work
+INFO: [VRFC 10-311] analyzing module memory_unit_tb

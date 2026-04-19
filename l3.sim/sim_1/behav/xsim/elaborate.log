@@ -1,0 +1,36 @@
+Vivado Simulator v2023.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/viv/vv/Vivado/2023.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_system_behav xil_defaultlib.tb_system xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/MemoryUnit.v" Line 19. Module MemoryUnit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/MarReg8.v" Line 2. Module MarReg8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/MbrReg8.v" Line 2. Module MbrReg8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/Ram256x8.v" Line 2. Module Ram256x8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/SevenSegDisplay.v" Line 1. Module SevenSegDisplay doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/MemoryUnit.v" Line 19. Module MemoryUnit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/MarReg8.v" Line 2. Module MarReg8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/MbrReg8.v" Line 2. Module MbrReg8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/Ram256x8.v" Line 2. Module Ram256x8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/l3/l3.srcs/sources_1/new/SevenSegDisplay.v" Line 1. Module SevenSegDisplay doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.uart_rx_default
+Compiling module xil_defaultlib.registers
+Compiling module xil_defaultlib.MarReg8
+Compiling module xil_defaultlib.MbrReg8
+Compiling module xil_defaultlib.Ram256x8
+Compiling module xil_defaultlib.MemoryUnit
+Compiling module xil_defaultlib.address_gen
+Compiling module xil_defaultlib.alu_mac
+Compiling module xil_defaultlib.datapath_bus
+Compiling module xil_defaultlib.control_unit
+Compiling module xil_defaultlib.SevenSegDisplay
+Compiling module xil_defaultlib.top
+Compiling module xil_defaultlib.tb_system
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_system_behav

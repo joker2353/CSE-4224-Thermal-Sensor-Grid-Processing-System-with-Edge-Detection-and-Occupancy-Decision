@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Fri Apr  3 22:18:27 2026
+# Process ID: 9768
+# Current directory: D:/vivado_projects/l3/l3.sim/sim_1/behav/xsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/multiplier_tb_behav/xsim_script.tcl}
+# Log file: D:/vivado_projects/l3/l3.sim/sim_1/behav/xsim/xsim.log
+# Journal file: D:/vivado_projects/l3/l3.sim/sim_1/behav/xsim\xsim.jou
+# Running On: Unbounded, OS: Windows, CPU Frequency: 3700 MHz, CPU Physical cores: 12, Host memory: 33934 MB
+#-----------------------------------------------------------
+source xsim.dir/multiplier_tb_behav/xsim_script.tcl
+# xsim {multiplier_tb_behav} -autoloadwcfg -runall
+Could not open the .mem file xsim.dir/multiplier_tb_behav/xsim.mem
+ERROR: [Simtcl 6-50] Simulation engine failed to start: The Simulation shut down unexpectedly during initialization.
+Please see the Tcl Console or the Messages for details.
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Apr  3 22:18:29 2026...
